@@ -28,13 +28,11 @@ freeze: false
 ```
 I am a Postdoctoral Fellow at the [Centre for the Politics of Feelings](https://www.politics-of-feelings.com) at the University of London. Before that, I was a doctoral candidate in the Marie-Curie network "[Interdisciplinary Perspectives of the Politics of Adolescence & Democracy](https://www.ippad.eu)" at Royal Holloway, University of London.
 
-In my research, I investigate how political beliefs develop, and the role our cognition and emotion plays in this. The developmental focus of my research works in two ways. First, I focus on adolescence and young adulthood, both psychologically and politically formative years. Second, I study processes of belief updating, examining how people change their minds in the face of new information, and the quirks and biases of our minds when we change our beliefs. 
+**Research Focus**: In my research, I investigate how political beliefs develop, and the role our cognition and emotion plays in this. The developmental focus of my research works in two ways. First, I focus on adolescence and young adulthood, both psychologically and politically formative years. Second, I study processes of belief updating, examining how people change their minds in the face of new information, and the quirks and biases of our minds when we change our beliefs. I also have a research interest in how young people feel about the future in times of multiple crises, and how this relates to their political views, including gender divides and support for democracy.
 
-I also have a research focus on how young people feel about the future in times of multiple crises, and how this relates to their political views, including gender divides and support for democracy.
+**Methodology**: My work has a strong interdisciplinary focus. I combine quantitative methods from the social and cognitive sciences, including survey experiments, text analysis, and cognitive modelling. I also place an emphasis on open science, and commit to openly sharing my work, data, and materials.
 
-My work  has a strong interdisciplinary focus. I combine quantitative methods from the social and cognitive sciences, including survey experiments, text analysis, and cognitive modelling. I also place an emphasis on open science, and commit to openly sharing my work, data, and materials.
-
-If you are interested to hear more, or would like to collaborate, [contact me](mailto:olaf.borghi@sas.ac.uk)!
+##### If you are interested to hear more, or would like to collaborate, [contact me](mailto:olaf.borghi@sas.ac.uk)!
 
 ## Recent news
 
