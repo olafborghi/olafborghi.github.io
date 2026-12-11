@@ -14,8 +14,8 @@ freeze: false
 <div class="home-hero">
   <img src="img/my_image.jpeg" class="hero-photo" alt="Photo of Olaf Borghi">
   <div class="hero-text">
-    <p class="hero-name" role="heading" aria-level="1">Olaf Borghi, MSc</p>
-    <p class="hero-subtitle">Postdoctoral Fellow | Centre for the Politics of Feelings</p>
+    <p class="hero-name" role="heading" aria-level="1">Dr Olaf Borghi</p>
+    <p class="hero-subtitle">Postdoctoral Fellow</p>
     <ul class="hero-links">
       <li><a href="https://bsky.app/profile/olafborghi.com"><i class="bi bi-bluesky" aria-hidden="true"></i>Bluesky</a></li>
       <li><a href="https://github.com/olafborghi"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
@@ -31,7 +31,7 @@ I am a Postdoctoral Fellow at the [Centre for the Politics of Feelings](https://
 
 In my research, I investigate how political beliefs and attitudes develop, and the cognitive and emotional factors underlying this development. The developmental focus of my research works in two ways. First, I focus on adolescence and young adulthood, times of cognitive, emotional, and political change. Second, I study processes of belief development, examining how people change their minds based on new information, and different biases that affect political belief formation and updating. I also have a research focus on how young people feel about and imagine their future in times of multiple crises, and how this relates to their support for democracy and ideological views, including gender divides on political issues.
 
-If you are interested in my work, would like to chat or collaborate, [contact me](mailto:olaf.borghi@rhul.ac.uk)!
+If you are interested in my work, would like to chat or collaborate, [contact me](mailto:olaf.borghi@sas.ac.uk)!
 
 ## Recent news
 
@@ -54,7 +54,6 @@ document.addEventListener("DOMContentLoaded", () => {
       prev.disabled = track.scrollLeft <= 2;
       next.disabled = track.scrollLeft >= max;
       carousel.classList.toggle("is-scrollable", track.scrollWidth > track.clientWidth + 2);
-      carousel.classList.toggle("at-end", track.scrollLeft >= max);
     };
     prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
     next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
@@ -68,4 +67,4 @@ document.addEventListener("DOMContentLoaded", () => {
 
 ## Methodological interests and open science
 
-My work has a strong methodological and interdisciplinary focus. I combine quantitative methods and tools from across the social, developmental, and cognitive sciences, including cognitive tasks, survey experiments, text analysis, and cognitive modelling. I also place a strong emphasis on open science, and commit to openly sharing data and materials for all my papers.
+My work has a strong methodological and interdisciplinary focus. I combine quantitative methods and tools from across the social, developmental, and cognitive sciences, including survey experiments, text analysis, and cognitive modelling. I also place a strong emphasis on open science, and commit to openly sharing data and materials for all my (co-)authored papers.
